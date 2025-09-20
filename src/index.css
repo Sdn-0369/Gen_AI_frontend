@@ -121,3 +121,11 @@
     @apply bg-background text-foreground;
   }
 }
+
+@html {
+  overflow-x: hidden;
+}
+
+[data-scroll-container] {
+  overflow: hidden;
+} 
